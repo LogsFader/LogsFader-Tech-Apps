@@ -1,3 +1,2 @@
 <!DOCTYPE html>
 <head>LogsFader Tech Apps</head>
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/0omOtYsniDOsmu11EWcnyp?utm_source=generator&si=4197beff9ace4d93" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
